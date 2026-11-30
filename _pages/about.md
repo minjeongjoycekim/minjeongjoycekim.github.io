@@ -23,6 +23,15 @@ Education can induce socially wasteful credential competition while providing in
 </details>
 
 ## Publications
+<strong>Pandemics and the Polarization of Reality: Evidence from Europe and the United States</strong> <br> 
+<span style="color: #808080;">(joint with [Marcella Alsan](https://economics.stanford.edu/people/marcella-alsan), [Stefanie Stantcheva](https://www.economics.harvard.edu/people/stefanie-stantcheva), and [David Y. Yang](https://www.economics.harvard.edu/people/david-yang))</span> <br>
+*Conditionally Accepted: The Journal of Politics*.
+<details markdown="1">
+<summary>Abstract (click to expand)</summary>
+During the COVID-19 pandemic, citizens of democratic nations faced a trade-off between civil liberties and public welfare as governments implemented measures to protect public health. Using surveys conducted at multiple intervals across five Western democracies, we examine how citizens' views on this trade-off evolved. We find that early in the pandemic, there was little partisan divide in any country, and objective COVID-19 risk was the leading predictor of willingness to sacrifice civil liberties. In later years, however, political affiliation became the primary factor explaining views toward this trade-off in the U.S. only. In Europe, views continued to be influenced mainly by disease prevalence. We also find the partisan gap among views in the U.S. is narrowed once conditioning on subjective beliefs about disease risk—suggesting that different interpretations of the same facts about the disease contributed to the divide.
+</details>
+
+<br>
 
 [<strong>The Value of In-Person Schooling During Times of Educational Disruption: Impacts on Students' Emotional Problems and Subjective Well-Being</strong>](https://www.sciencedirect.com/science/article/pii/S0272775726000300) <br>
 <span style="color: #808080;">(joint with [Youjin Hahn](https://sites.google.com/site/youjinhahn/), [Hyuncheol Bryant Kim](https://sites.google.com/site/hk2405/home), and [Hee-Seung Yang](https://sites.google.com/site/heeseungyang/))</span> <br>
@@ -56,12 +65,11 @@ Concerns have been raised about the "demise of democracy," possibly accelerated 
 
 ## Working Papers
 
-<strong>Pandemics and the Polarization of Reality: Evidence from Europe and the United States</strong> <br> 
-<span style="color: #808080;">(joint with [Marcella Alsan](https://economics.stanford.edu/people/marcella-alsan), [Stefanie Stantcheva](https://www.economics.harvard.edu/people/stefanie-stantcheva), and [David Y. Yang](https://www.economics.harvard.edu/people/david-yang))</span> <br>
-*Conditionally Accepted: The Journal of Politics*.
+[<strong>Beyond the Résumé: Blind Hiring in a Multi-Stage Hiring Process</strong>](https://www.dropbox.com/scl/fi/9p3659p8l7wk9mzdpqp5k/Blind_Hiring_draft_nov2026.pdf?rlkey=2sx6bemzr0bfb2fqdhhd009i6&st=3csqse5c&dl=0)<br> 
+<span style="color: #808080;">(joint with Hee Sung Kim and Seung Yong Sung)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
-During the COVID-19 pandemic, citizens of democratic nations faced a trade-off between civil liberties and public welfare as governments implemented measures to protect public health. Using surveys conducted at multiple intervals across five Western democracies, we examine how citizens' views on this trade-off evolved. We find that early in the pandemic, there was little partisan divide in any country, and objective COVID-19 risk was the leading predictor of willingness to sacrifice civil liberties. In later years, however, political affiliation became the primary factor explaining views toward this trade-off in the U.S. only. In Europe, views continued to be influenced mainly by disease prevalence. We also find the partisan gap among views in the U.S. is narrowed once conditioning on subjective beliefs about disease risk—suggesting that different interpretations of the same facts about the disease contributed to the divide.
+Hiring often combines resume screening with a subsequent technical assessment, yet evidence on the effects of blinding applicants' observables commonly focuses on an individual stage. We study the effect of blinding using 18 real applicant profiles evaluated by 137 human resources (HR) professionals and 153 software engineers. We vary demographic names across actual job applicants' profiles and randomly assign evaluators to either observe hypothetical names across six demographic groups or observe blinded names. Engineers also observe a proxy of workers' productivity that reflects the technical interviews common in the industry. We combine HR and engineer evaluations into two-stage funnels, as if HR screens and engineers then hire from a smaller subset of screened candidates. Across funnel configurations, estimated effects on average selected coding performance are small. The findings show that screening structure changes which demographic responses reach final selection and which groups benefit from blind hiring.
 </details>
 
 <br>
@@ -70,15 +78,6 @@ During the COVID-19 pandemic, citizens of democratic nations faced a trade-off b
 <span style="color: #808080;">(joint with Artur Król and Michal Myck)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
-</details>
-
-<br>
-
-[<strong>Beyond the Résumé: Blind Hiring in a Multi-Stage Hiring Process</strong>](https://www.dropbox.com/scl/fi/9p3659p8l7wk9mzdpqp5k/Blind_Hiring_draft_nov2026.pdf?rlkey=2sx6bemzr0bfb2fqdhhd009i6&st=3csqse5c&dl=0)<br> 
-<span style="color: #808080;">(joint with Hee Sung Kim and Seung Yong Sung)</span> <br>
-<details markdown="1">
-<summary>Abstract (click to expand)</summary>
-Hiring often combines resume screening with a subsequent technical assessment, yet evidence on the effects of blinding applicants' observables commonly focuses on an individual stage. We study the effect of blinding using 18 real applicant profiles evaluated by 137 human resources (HR) professionals and 153 software engineers. We vary demographic names across actual job applicants' profiles and randomly assign evaluators to either observe hypothetical names across six demographic groups or observe blinded names. Engineers also observe a proxy of workers' productivity that reflects the technical interviews common in the industry. We combine HR and engineer evaluations into two-stage funnels, as if HR screens and engineers then hire from a smaller subset of screened candidates. Across funnel configurations, estimated effects on average selected coding performance are small. The findings show that screening structure changes which demographic responses reach final selection and which groups benefit from blind hiring.
 </details>
 
 <hr>
