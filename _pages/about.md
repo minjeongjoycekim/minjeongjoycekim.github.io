@@ -16,7 +16,7 @@ My research interests are at the intersection of public and labor economics. I a
 
 ## Job Market Paper
 
-[<strong>Should Education Be Taxed or Subsidized? Optimal Policies with Signaling and Information</strong>](https://www.dropbox.com/scl/fi/mdbf4satqfrsm6ifxkdmm/optimal_tax_subsidy_signals_mjoycekim.pdf?rlkey=wmsnyffdqfll1cltyjx2fsfst&dl=0) <br>
+[<strong>Should Education Be Taxed or Subsidized? Optimal Policies with Signaling and Information</strong>](/files/JobMarketPaper_MinjeongJoyce_Kim.pdf) <br>
 <details open markdown="1">
 <summary>Abstract (click to expand)</summary>
 Education can induce socially wasteful credential competition while providing information that improves worker--task assignment. I study jointly optimal nonlinear income taxes and education subsidies in a model where schooling raises productivity, signals ability through credentials, and improves worker-specific signal precision. Optimal education subsidies account for two effects that workers do not internalize: schooling's effects on income tax revenue, and the wage spillovers arising when aggregate schooling changes what credentials reveal about ability. Standard signaling models imply that governments can correct the second externality by taxing education, but incorporating worker-specific precision weakens this corrective motive by reducing employers' reliance on credentials. Precision also changes the earnings distribution and redistributive targeting through task assignment, supporting higher income taxes under strong redistributive preferences. Higher income taxes increase the revenue recaptured from schooling, strengthening the fiscal motive for subsidies that preserve investment incentives. As a result, education taxes are reduced, in some cases turning into subsidies. 
@@ -65,7 +65,7 @@ Concerns have been raised about the "demise of democracy," possibly accelerated 
 
 ## Working Papers
 
-[<strong>Beyond the Résumé: Blind Hiring in a Multi-Stage Hiring Process</strong>](https://www.dropbox.com/scl/fi/9p3659p8l7wk9mzdpqp5k/Blind_Hiring_draft_nov2026.pdf?rlkey=2sx6bemzr0bfb2fqdhhd009i6&st=3csqse5c&dl=0)<br> 
+[<strong>Beyond the Résumé: Blind Hiring in a Multi-Stage Hiring Process</strong>](/files/Blind_Hiring_draft_nov2026.pdf)<br> 
 <span style="color: #808080;">(joint with Hee Sung Kim and Seung Yong Sung)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
