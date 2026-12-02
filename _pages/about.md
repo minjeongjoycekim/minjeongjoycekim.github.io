@@ -12,7 +12,7 @@ I am a PhD Candidate in Economics at the University of Michigan. **I am on the 2
 
 My research interests are at the intersection of public and labor economics. I am particularly interested in the topics of taxation, human capital, inequality, labor market discrimination, and political economy.
 
-**Contact**: <a href="mailto:joycekim@umich.edu">joycekim@umich.edu</a>  / **CV**: [View Here](https://www.dropbox.com/scl/fi/8vybfuqsi012lpkubn1l9/CV_Minjeong_Joyce_Kim.pdf?rlkey=4erpwnovqg09aai1nu9dv8enc&st=xr6k8kn7&dl=0)
+**Contact**: <a href="mailto:joycekim@umich.edu">joycekim@umich.edu</a>  / **CV**: [View Here](/files/CV_Minjeong_Joyce_Kim.pdf)
 
 ## Job Market Paper
 
@@ -74,7 +74,7 @@ Hiring often combines resume screening with a subsequent technical assessment, y
 
 <br>
 
-[<strong>Consequences of Exempting Young People from Income Tax: Earnings, Employment, and Education</strong>](https://www.dropbox.com/scl/fi/s2jjcw3amxq5hgt57s37e/ZeroPIT_Kim_Krol_Myck.pdf?rlkey=3mo04f17jv232pz1l6pknbsbp&st=i75mjq4p&dl=0)<br> 
+[<strong>Consequences of Exempting Young People from Income Tax: Earnings, Employment, and Education</strong>](/files/ZeroPIT_Kim_Krol_Myck.pdf)<br> 
 <span style="color: #808080;">(joint with Artur Król and Michal Myck)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
