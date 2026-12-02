@@ -78,6 +78,7 @@ Hiring often combines resume screening with a subsequent technical assessment, y
 <span style="color: #808080;">(joint with Artur Król and Michal Myck)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
+We study how Poland’s 2019 personal income tax exemption for workers under age 26 affected earnings, employment, and education. Using a nationally representative household survey and an employer-reported earnings survey, we compare outcomes for eligible young adults with those of a comparison group over age 26 before and after the reform. The two surveys imply different divisions of the tax savings between workers and employers, even after we adjust for changes in the composition of workers and jobs. In the household survey, calculated gross monthly earnings fall among young full-time employees relative to older employees, while take-home pay changes little. In the employer survey, which covers establishments with at least ten employees, calculated net October earnings rise and gross earnings change little. We find no detectable increase in youth employment, although young full-time employees record more annual hours and longer tenure with the same employer. While we find little evidence that the exemption lowered degree attainment, enrollment without a degree rises, especially among cohorts eligible throughout their studies, suggesting evidence of later degree completion in response to the policy reform.
 </details>
 
 <hr>
