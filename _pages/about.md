@@ -74,7 +74,7 @@ Hiring often combines resume screening with a subsequent technical assessment, y
 
 <br>
 
-<strong>Consequences of Exempting Young People from Income Tax: Earnings, Employment, and Education</strong> _[Draft will be available soon!]_<br> 
+[<strong>Consequences of Exempting Young People from Income Tax: Earnings, Employment, and Education</strong>](/files/ZeroPIT_Kim_Krol_Myck.pdf) _[Draft will be available soon!]_<br> 
 <span style="color: #808080;">(joint with Artur Król and Michal Myck)</span> <br>
 <details markdown="1">
 <summary>Abstract (click to expand)</summary>
