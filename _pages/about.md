@@ -12,7 +12,7 @@ I am a PhD Candidate in Economics at the University of Michigan. **I am on the 2
 
 My research interests are at the intersection of public and labor economics. I am particularly interested in the topics of taxation, human capital, inequality, labor market discrimination, and political economy.
 
-**Contact**: <a href="mailto:joycekim@umich.edu">joycekim@umich.edu</a>  / **CV**: [View Here](/files/CV_Minjeong_Joyce_Kim.pdf)
+**Contact**: <a href="mailto:joycekim@umich.edu">joycekim@umich.edu</a>  / **CV**: [View Here](https://www.dropbox.com/scl/fi/8vybfuqsi012lpkubn1l9/CV_Minjeong_Joyce_Kim.pdf?rlkey=4erpwnovqg09aai1nu9dv8enc&st=xr6k8kn7&dl=0)
 
 ## Job Market Paper
 
